@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>തിരുമുൽപ്പാട് ശേഖരം · ജീവിതവും ചിന്തകളും</title>
+<meta name="description" content="വൈദ്യഭൂഷണം കെ. രാഘവൻ തിരുമുൽപ്പാടിന്റെ ശേഖരത്തിലെ ഡിജിറ്റൈസ് ചെയ്ത ആനുകാലികങ്ങൾ: ആയുർവേദരത്നം, ആയുർവേദ ചന്ദ്രിക, ഫിസിഷ്യൻ, ആരോഗ്യബന്ധു തുടങ്ങിയവ.">
+<meta name="theme-color" content="#f5efe3">
+<link rel="alternate" hreflang="en" href="../archive.html">
+<link rel="icon" href="../assets/img/favicon.png">
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./"><b>തിരുമുൽപ്പാട്</b><span>1920 – 2010</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="./#life">ജീവിതം</a>
+      <a href="./#works">കൃതികൾ</a>
+      <a href="./#honours">ബഹുമതികൾ</a>
+      <a href="./#words">വാക്കുകൾ</a>
+      <a class="cta" href="archive.html" aria-current="page">ശേഖരം</a>
+    </nav>
+    <a class="lang-switch" href="../archive.html" lang="en" hreflang="en">English</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="mmenu">മെനു</button>
+  </div>
+  <div class="mobile-menu" id="mmenu" data-open="false">
+    <a href="./">പൂമുഖം</a><a href="./#life">ജീവിതം</a><a href="./#works">കൃതികൾ</a>
+    <a href="./#honours">ബഹുമതികൾ</a><a href="./#words">വാക്കുകൾ</a>
+  </div>
+</header>
+
+<main>
+  <section class="arch-hero">
+    <div class="wrap">
+      <p class="eyebrow">തിരുമുൽപ്പാട് ശേഖരം</p>
+      <h1>അദ്ദേഹത്തിന്റെ ശേഖരത്തിലെ ആനുകാലികങ്ങൾ</h1>
+      <p class="lead">രാഘവൻ തിരുമുൽപ്പാട് വായിച്ചതും എഴുതിയതും സൂക്ഷിച്ചതുമായ മാസികകളും ജേണലുകളും, സഹ്യ ഡിജിറ്റൽ കൺസർവേഷൻ ഫൗണ്ടേഷൻ പേജുപേജായി സ്കാൻ ചെയ്തത്. വിവരങ്ങൾക്കും, ലഭ്യമെങ്കിൽ പൂർണ്ണ PDF-നും, കവറിൽ തൊടുക.</p>
+      <div class="arch-stats" id="stats"></div>
+    </div>
+  </section>
+
+  <div class="controls">
+    <div class="wrap">
+      <div class="row">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="q" type="search" placeholder="തലക്കെട്ട്, വർഷം, പ്രസാധകർ… തിരയുക" autocomplete="off" aria-label="ശേഖരത്തിൽ തിരയുക">
+        </label>
+        <select id="decade" aria-label="ദശകം"></select>
+        <div class="seg" role="group" aria-label="കാണിക്കുക">
+          <button data-scope="digitised" aria-pressed="true">കവറുള്ളവ</button>
+          <button data-scope="all" aria-pressed="false">മുഴുവൻ പട്ടിക</button>
+        </div>
+        <div class="seg" role="group" aria-label="കാഴ്ച">
+          <button data-view="covers" aria-pressed="true">കവറുകൾ</button>
+          <button data-view="list" aria-pressed="false">പട്ടിക</button>
+        </div>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="പ്രസിദ്ധീകരണം"></div>
+    </div>
+  </div>
+
+  <div class="wrap" style="padding-bottom:80px">
+    <p class="result-line" id="count" aria-live="polite"></p>
+    <div id="results"></div>
+  </div>
+</main>
+
+<dialog class="viewer" id="viewer" aria-labelledby="v-title">
+  <button class="x" id="v-close" aria-label="അടയ്ക്കുക">×</button>
+  <div class="inner">
+    <div class="pic" id="v-pic"></div>
+    <div class="info">
+      <p class="eyebrow" id="v-pub"></p>
+      <h3 id="v-title"></h3>
+      <dl id="v-dl"></dl>
+      <div class="actions">
+        <span id="v-open"></span>
+        <div class="nav-btns" style="margin-left:auto"><button id="v-prev" aria-label="മുമ്പത്തേത്">←</button><button id="v-next" aria-label="അടുത്തത്">→</button></div>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div><h4>ശേഖരത്തെക്കുറിച്ച്</h4><p>സഹ്യ ഡിജിറ്റൽ കൺസർവേഷൻ ഫൗണ്ടേഷൻ തയ്യാറാക്കി പരിപാലിക്കുന്ന ശേഖരം. ഓരോ ലക്കവും പൂർണ്ണമായി സ്കാൻ ചെയ്ത്, പ്രസാധകർ, തീയതി, പേജുകളുടെ എണ്ണം എന്നിവ സഹിതം പട്ടികപ്പെടുത്തിയിരിക്കുന്നു. കവർ ചിത്രം ഇനിയും ചേർക്കാത്ത ലക്കങ്ങൾ മുഴുവൻ പട്ടികയിൽ കാണാം. PDF-കൾ ശേഖരത്തിന്റെ ഗൂഗിൾ ഡ്രൈവിൽ നിന്നു തുറക്കുന്നു.</p></div>
+      <div><h4>കാണുക</h4><ul><li><a href="./">പൂമുഖം</a></li><li><a href="./#works">കൃതികൾ</a></li><li><a href="../archive.html" lang="en">English</a></li></ul></div>
+      <div><h4>കടപ്പാട്</h4><ul><li>ശേഖരം: സഹ്യ ഡിജിറ്റൽ കൺസർവേഷൻ ഫൗണ്ടേഷൻ</li><li>സ്കാനിങ്: വിദ്യ എൻ. എസ്., മനോജ് കരിങ്ങാമഠത്തിൽ<br>ആധാരം: <a href="https://www.thirumulpad.com/" rel="noopener">thirumulpad.com</a></li></ul></div>
+    </div>
+    <p class="fine">ഡിജിറ്റൽ ശേഖരം തയ്യാറാക്കി പരിപാലിക്കുന്നത് സഹ്യ ഡിജിറ്റൽ കൺസർവേഷൻ ഫൗണ്ടേഷൻ. പഠനത്തിനും സ്മരണയ്ക്കുമായാണ് സ്കാനുകൾ പങ്കിടുന്നത്; ആനുകാലികങ്ങളുടെ അവകാശം അതതു പ്രസാധകർക്ക്.</p>
+  </div>
+</footer>
+
+<script>window.ASSET_BASE = "../";</script>
+<script src="../assets/archive-data.js"></script>
+<script src="../assets/i18n.js"></script>
+<script src="../assets/archive.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Thirumulpad Archive · His Life & Thoughts</title>
+<meta name="description" content="Browse the digitised periodicals from the collection of Vaidyabhooshanam K. Raghavan Thirumulpad: Ayurveda Ratnam, Ayurveda Chandrika, Physician, Arogya Bandhu and more.">
+<meta name="theme-color" content="#f5efe3">
+<link rel="alternate" hreflang="ml" href="ml/archive.html">
+<link rel="icon" href="assets/img/favicon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./"><b>Thirumulpad</b><span>1920 – 2010</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="./#life">Life</a>
+      <a href="./#works">Works</a>
+      <a href="./#honours">Honours</a>
+      <a href="./#words">In his words</a>
+      <a class="cta" href="archive.html" aria-current="page">Archive</a>
+    </nav>
+    <a class="lang-switch" href="ml/archive.html" lang="ml" hreflang="ml">മലയാളം</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="mmenu">Menu</button>
+  </div>
+  <div class="mobile-menu" id="mmenu" data-open="false">
+    <a href="./">Home</a><a href="./#life">Life</a><a href="./#works">Works</a>
+    <a href="./#honours">Honours</a><a href="./#words">In his words</a>
+  </div>
+</header>
+
+<main>
+  <section class="arch-hero">
+    <div class="wrap">
+      <p class="eyebrow">The Thirumulpad Archive</p>
+      <h1>Periodicals from his collection</h1>
+      <p class="lead">Magazines and journals that Raghavan Thirumulpad read, wrote in and kept, scanned page by page by Sahya Digital Conservation Foundation. Tap a cover for details and, where available, the full PDF.</p>
+      <div class="arch-stats" id="stats"></div>
+    </div>
+  </section>
+
+  <div class="controls">
+    <div class="wrap">
+      <div class="row">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="q" type="search" placeholder="Search title, year, publisher…" autocomplete="off" aria-label="Search the archive">
+        </label>
+        <select id="decade" aria-label="Decade"></select>
+        <div class="seg" role="group" aria-label="Show">
+          <button data-scope="digitised" aria-pressed="true">With covers</button>
+          <button data-scope="all" aria-pressed="false">Full catalogue</button>
+        </div>
+        <div class="seg" role="group" aria-label="View">
+          <button data-view="covers" aria-pressed="true">Covers</button>
+          <button data-view="list" aria-pressed="false">List</button>
+        </div>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="Publication"></div>
+    </div>
+  </div>
+
+  <div class="wrap" style="padding-bottom:80px">
+    <p class="result-line" id="count" aria-live="polite"></p>
+    <div id="results"></div>
+  </div>
+</main>
+
+<dialog class="viewer" id="viewer" aria-labelledby="v-title">
+  <button class="x" id="v-close" aria-label="Close">×</button>
+  <div class="inner">
+    <div class="pic" id="v-pic"></div>
+    <div class="info">
+      <p class="eyebrow" id="v-pub"></p>
+      <h3 id="v-title"></h3>
+      <dl id="v-dl"></dl>
+      <div class="actions">
+        <span id="v-open"></span>
+        <div class="nav-btns" style="margin-left:auto"><button id="v-prev" aria-label="Previous">←</button><button id="v-next" aria-label="Next">→</button></div>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div><h4>About the archive</h4><p>Built and maintained by Sahya Digital Conservation Foundation. Each issue is scanned in full and catalogued with its publisher, date and page count. Issues without a cover image yet are listed in the full catalogue. PDFs open from the archive's Google Drive.</p></div>
+      <div><h4>Explore</h4><ul><li><a href="./">Homage</a></li><li><a href="./#works">His books</a></li><li><a href="ml/archive.html" lang="ml">മലയാളം</a></li></ul></div>
+      <div><h4>Credits</h4><ul><li>Archive: Sahya Digital Conservation Foundation</li><li>Scanning: Vidya N S, Manoj Karingamadathil<br>Based on <a href="https://www.thirumulpad.com/" rel="noopener">thirumulpad.com</a></li></ul></div>
+    </div>
+    <p class="fine">Digital archive built and maintained by Sahya Digital Conservation Foundation. Scans are shared for study and remembrance; rights in the periodicals remain with their publishers.</p>
+  </div>
+</footer>
+
+<script>window.ASSET_BASE = "";</script>
+<script src="assets/archive-data.js"></script>
+<script src="assets/i18n.js"></script>
+<script src="assets/archive.js"></script>
+</body>
+</html>
