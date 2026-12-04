@@ -7,7 +7,7 @@
 <meta name="description" content="{{meta_desc}}">
 <meta property="og:title" content="{{site_title}}">
 <meta property="og:description" content="{{meta_desc}}">
-<meta property="og:image" content="{{dir_prefix}}assets/img/portrait.jpg">
+<meta property="og:image" content="https://sahyafoundation.github.io/thirumulpad/assets/img/portrait-colour.jpg">
 <meta name="theme-color" content="#f5efe3">
 <link rel="alternate" hreflang="{{other_lang}}" href="{{other_href}}">
 <link rel="icon" href="{{dir_prefix}}assets/img/favicon.png">
@@ -68,10 +68,16 @@
       <div class="prose">
 {{@life}}
       </div>
-      <aside class="facts" aria-label="{{facts_label}}">
-        <dl>
+      <aside class="facts-col">
+        <figure class="photo">
+          <img src="{{dir_prefix}}assets/img/portrait-colour.jpg" alt="{{photo_alt}}" width="900" height="1200" loading="lazy">
+          <figcaption>{{photo_credit}}</figcaption>
+        </figure>
+        <div class="facts" aria-label="{{facts_label}}">
+          <dl>
 {{@facts}}
-        </dl>
+          </dl>
+        </div>
       </aside>
     </div>
   </div>
