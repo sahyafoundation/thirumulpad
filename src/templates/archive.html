@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{archive_title}}</title>
+<meta name="description" content="{{archive_meta_desc}}">
+<meta name="theme-color" content="#f5efe3">
+<link rel="alternate" hreflang="{{other_lang}}" href="{{other_href}}archive.html">
+<link rel="icon" href="{{dir_prefix}}assets/img/favicon.png">
+<link rel="stylesheet" href="{{dir_prefix}}assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./"><b>{{brand}}</b><span>1920 – 2010</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="./#life">{{nav_life}}</a>
+      <a href="./#works">{{nav_works}}</a>
+      <a href="./#honours">{{nav_honours}}</a>
+      <a href="./#words">{{nav_words}}</a>
+      <a class="cta" href="archive.html" aria-current="page">{{nav_archive}}</a>
+    </nav>
+    <a class="lang-switch" href="{{other_href}}archive.html" lang="{{other_lang}}" hreflang="{{other_lang}}">{{other_label}}</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="mmenu">{{menu}}</button>
+  </div>
+  <div class="mobile-menu" id="mmenu" data-open="false">
+    <a href="./">{{nav_home}}</a><a href="./#life">{{nav_life}}</a><a href="./#works">{{nav_works}}</a>
+    <a href="./#honours">{{nav_honours}}</a><a href="./#words">{{nav_words}}</a>
+  </div>
+</header>
+
+<main>
+  <section class="arch-hero">
+    <div class="wrap">
+      <p class="eyebrow">{{arch_eyebrow}}</p>
+      <h1>{{arch_h1}}</h1>
+      <p class="lead">{{arch_lead}}</p>
+      <div class="arch-stats" id="stats"></div>
+    </div>
+  </section>
+
+  <div class="controls">
+    <div class="wrap">
+      <div class="row">
+        <label class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="q" type="search" placeholder="{{search_ph}}" autocomplete="off" aria-label="{{search_label}}">
+        </label>
+        <select id="decade" aria-label="{{decade_label}}"></select>
+        <div class="seg" role="group" aria-label="{{scope_label}}">
+          <button data-scope="digitised" aria-pressed="true">{{scope_dig}}</button>
+          <button data-scope="all" aria-pressed="false">{{scope_all}}</button>
+        </div>
+        <div class="seg" role="group" aria-label="{{view_label}}">
+          <button data-view="covers" aria-pressed="true">{{view_covers}}</button>
+          <button data-view="list" aria-pressed="false">{{view_list}}</button>
+        </div>
+      </div>
+      <div class="chips" id="chips" role="group" aria-label="{{pub_label}}"></div>
+    </div>
+  </div>
+
+  <div class="wrap" style="padding-bottom:80px">
+    <p class="result-line" id="count" aria-live="polite"></p>
+    <div id="results"></div>
+  </div>
+</main>
+
+<dialog class="viewer" id="viewer" aria-labelledby="v-title">
+  <button class="x" id="v-close" aria-label="{{close}}">×</button>
+  <div class="inner">
+    <div class="pic" id="v-pic"></div>
+    <div class="info">
+      <p class="eyebrow" id="v-pub"></p>
+      <h3 id="v-title"></h3>
+      <dl id="v-dl"></dl>
+      <div class="actions">
+        <span id="v-open"></span>
+        <div class="nav-btns" style="margin-left:auto"><button id="v-prev" aria-label="{{prev}}">←</button><button id="v-next" aria-label="{{next}}">→</button></div>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div><h4>{{arch_foot_about_h}}</h4><p>{{arch_foot_about}}</p></div>
+      <div><h4>{{foot_explore}}</h4><ul><li><a href="./">{{arch_foot_explore1}}</a></li><li><a href="./#works">{{arch_foot_explore2}}</a></li><li><a href="{{other_href}}archive.html" lang="{{other_lang}}">{{other_label}}</a></li></ul></div>
+      <div><h4>{{arch_foot_credits}}</h4><ul><li>{{arch_foot_c1}}</li><li>{{arch_foot_c2}}</li></ul></div>
+    </div>
+    <p class="fine">{{arch_fine}}</p>
+  </div>
+</footer>
+
+<script>window.ASSET_BASE = "{{dir_prefix}}";</script>
+<script src="{{dir_prefix}}assets/archive-data.js"></script>
+<script src="{{dir_prefix}}assets/i18n.js"></script>
+<script src="{{dir_prefix}}assets/archive.js"></script>
+</body>
+</html>

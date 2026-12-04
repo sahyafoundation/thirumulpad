@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{site_title}}</title>
+<meta name="description" content="{{meta_desc}}">
+<meta property="og:title" content="{{site_title}}">
+<meta property="og:description" content="{{meta_desc}}">
+<meta property="og:image" content="{{dir_prefix}}assets/img/portrait.jpg">
+<meta name="theme-color" content="#f5efe3">
+<link rel="alternate" hreflang="{{other_lang}}" href="{{other_href}}">
+<link rel="icon" href="{{dir_prefix}}assets/img/favicon.png">
+<link rel="stylesheet" href="{{dir_prefix}}assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top"><b>{{brand}}</b><span>1920 – 2010</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#life">{{nav_life}}</a>
+      <a href="#timeline">{{nav_timeline}}</a>
+      <a href="#works">{{nav_works}}</a>
+      <a href="#honours">{{nav_honours}}</a>
+      <a href="#words">{{nav_words}}</a>
+      <a class="cta" href="archive.html">{{nav_archive}}</a>
+    </nav>
+    <a class="lang-switch" href="{{other_href}}" lang="{{other_lang}}" hreflang="{{other_lang}}">{{other_label}}</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="mmenu">{{menu}}</button>
+  </div>
+  <div class="mobile-menu" id="mmenu" data-open="false">
+    <a href="#life">{{nav_life}}</a><a href="#timeline">{{nav_timeline}}</a><a href="#works">{{nav_works}}</a>
+    <a href="#honours">{{nav_honours}}</a><a href="#words">{{nav_words}}</a><a href="archive.html">{{nav_archive}}</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <figure class="portrait">
+      <img src="{{dir_prefix}}assets/img/portrait.jpg" alt="{{portrait_alt}}" width="341" height="524">
+      <figcaption>{{portrait_cap}}</figcaption>
+    </figure>
+    <div class="hero-text">
+      <p class="hero-pre">{{hero_pre}}</p>
+      <h1>{{hero_name}}</h1>
+      <p class="tagline">{{hero_tagline}}</p>
+      <p class="dates">{{hero_dates}}</p>
+      <p class="hero-alt" lang="{{hero_alt_lang}}">{{hero_alt_name}}</p>
+      <ul class="titles">{{@chips}}</ul>
+      <p class="lead">{{hero_lead}}</p>
+      <div class="btns">
+        <a class="btn solid" href="archive.html">{{btn_archive}}</a>
+        <a class="btn" href="#life">{{btn_life}}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ribbon" aria-label="{{ribbon_label}}"><div class="ribbon-track" id="ribbon"></div></div>
+
+<section id="life">
+  <div class="wrap">
+    <p class="eyebrow">{{life_eyebrow}}</p>
+    <h2>{{life_h2}}</h2>
+    <div class="life">
+      <div class="prose">
+{{@life}}
+      </div>
+      <aside class="facts" aria-label="{{facts_label}}">
+        <dl>
+{{@facts}}
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="wrap">
+    <div class="section-head"><div><p class="eyebrow">{{tl_eyebrow}}</p><h2>{{tl_h2}}</h2></div></div>
+    <ol class="timeline">
+{{@timeline}}
+    </ol>
+  </div>
+</section>
+
+<section id="facets">
+  <div class="wrap">
+    <p class="eyebrow">{{fac_eyebrow}}</p>
+    <h2>{{fac_h2}}</h2>
+    <p class="lead" style="margin-bottom:34px">{{fac_lead}}</p>
+    <div class="facets">
+{{@facets}}
+    </div>
+  </div>
+</section>
+
+<section id="works">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="eyebrow">{{works_eyebrow}}</p><h2>{{works_h2}}</h2></div>
+      <p class="lead">{{works_lead}}</p>
+    </div>
+    <div class="stats">{{@works_stats}}</div>
+    <div class="tabs" role="tablist" aria-label="{{tabs_label}}">
+      <button class="tab" role="tab" aria-selected="true" data-cat="major">{{tab_major}} ({{@n_major}})</button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="ashtanga">{{tab_ashtanga}} (12)</button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="minor">{{tab_minor}}</button>
+      <button class="tab" role="tab" aria-selected="false" data-cat="edited">{{tab_edited}}</button>
+    </div>
+    <ul class="works" id="works-list">
+{{@works}}
+    </ul>
+    <figure class="quote">
+      <p>{{works_quote}}</p>
+      <cite>{{works_quote_cite}}</cite>
+    </figure>
+  </div>
+</section>
+
+<section id="honours">
+  <div class="wrap">
+    <p class="eyebrow">{{hon_eyebrow}}</p>
+    <h2>{{hon_h2}}</h2>
+    <p class="lead">{{hon_lead}}</p>
+    <div class="prizes">{{@prizes}}</div>
+    <p class="legend"><span style="background:var(--saffron-soft)"></span>{{prize_first}} <span style="background:var(--card)"></span>{{prize_second}}</p>
+    <div class="awards">
+{{@awards}}
+    </div>
+    <details class="more">
+      <summary>{{hon_more}}</summary>
+      <ul class="honours">
+{{@honours}}
+      </ul>
+    </details>
+  </div>
+</section>
+
+<section id="words" class="words">
+  <div class="wrap">
+    <p class="eyebrow">{{words_eyebrow}}</p>
+    <h2>{{words_h2}}</h2>
+    <p class="lead">{{words_lead}}</p>
+    <div class="sayings">
+{{@sayings}}
+    </div>
+    <div class="qa">
+{{@qa}}
+    </div>
+  </div>
+</section>
+
+<section id="padma">
+  <div class="wrap">
+    <div class="section-head">
+      <div><p class="eyebrow">{{padma_eyebrow}}</p><h2>{{padma_h2}}</h2></div>
+      <p class="lead">{{padma_lead}}</p>
+    </div>
+    <div class="padma">
+      <figure><img src="{{dir_prefix}}assets/img/padma-1.jpg" alt="{{padma_alt}}" loading="lazy"><figcaption>{{padma_cap1}}</figcaption></figure>
+      <figure><img src="{{dir_prefix}}assets/img/padma-medal.jpg" alt="{{padma_cap2}}" loading="lazy"><figcaption>{{padma_cap2}}</figcaption></figure>
+      <figure><img src="{{dir_prefix}}assets/img/padma-2.jpg" alt="{{padma_alt}}" loading="lazy"></figure>
+      <figure><img src="{{dir_prefix}}assets/img/padma-3.jpg" alt="{{padma_alt}}" loading="lazy"></figure>
+      <figure><img src="{{dir_prefix}}assets/img/padma-4.jpg" alt="{{padma_alt}}" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section id="archive">
+  <div class="wrap teaser">
+    <div>
+      <p class="eyebrow">{{teaser_eyebrow}}</p>
+      <h2>{{teaser_h2}}</h2>
+      <p class="lead">{{teaser_lead}}</p>
+      <div class="arch-stats" id="teaser-stats"></div>
+      <div class="btns"><a class="btn solid" href="archive.html">{{teaser_btn}}</a></div>
+    </div>
+    <div class="collage" id="collage"></div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div><h4>{{foot_about_h}}</h4><p>{{foot_about}}</p></div>
+      <div><h4>{{foot_explore}}</h4>
+        <ul><li><a href="#life">{{nav_life}}</a></li><li><a href="#works">{{nav_works}}</a></li><li><a href="#honours">{{nav_honours}}</a></li><li><a href="archive.html">{{nav_archive}}</a></li><li><a href="{{other_href}}" lang="{{other_lang}}">{{other_label}}</a></li></ul>
+      </div>
+      <div><h4>{{foot_sources}}</h4><ul><li>{{foot_src1}}</li><li>{{foot_src2}}</li></ul></div>
+    </div>
+    <p class="fine">{{foot_fine}}</p>
+  </div>
+</footer>
+
+<script>window.ASSET_BASE = "{{dir_prefix}}";</script>
+<script src="{{dir_prefix}}assets/archive-data.js"></script>
+<script src="{{dir_prefix}}assets/i18n.js"></script>
+<script src="{{dir_prefix}}assets/home.js"></script>
+</body>
+</html>
